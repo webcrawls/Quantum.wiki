@@ -1,5 +1,14 @@
 This page contains a list of rules included with QuantumAPI.
 
+### TOC
+
+- `avoid-block`
+- `only-block`
+- `avoid-biome`
+- `only-biome`
+- `avoid-entity`
+- `nearby-entity`
+
 ## `avoid-block`
 
 Invalidates a location if it's [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) type is a specific type. 
