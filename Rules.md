@@ -2,12 +2,12 @@ This page contains a list of rules included with QuantumAPI.
 
 ### TOC
 
-- `avoid-block`
-- `only-block`
-- `avoid-biome`
-- `only-biome`
-- `avoid-entity`
-- `nearby-entity`
+- [`avoid-block`](https://github.com/kadenscott/Quantum/wiki/Rules#avoid-block)
+- [`only-block`]https://github.com/kadenscott/Quantum/wiki/Rules#only-block)
+- [`avoid-biome`]https://github.com/kadenscott/Quantum/wiki/Rules#avoid-biome)
+- [`only-biome`]https://github.com/kadenscott/Quantum/wiki/Rules#only-biome)
+- [`avoid-entity`]https://github.com/kadenscott/Quantum/wiki/Rules#avoid-entity)
+- [`nearby-entity`]https://github.com/kadenscott/Quantum/wiki/Rules#nearby-entity)
 
 ## `avoid-block`
 
