@@ -1,0 +1,125 @@
+This page contains a list of rules included with QuantumAPI.
+
+## `avoid-block`
+
+Invalidates a location if it's [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) type is a specific type. 
+
+#### Options
+
+- **`block-types`**: A list of [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)s
+
+#### Example
+
+```properties
+// Rulesets configuration
+{
+  type: avoid-block
+  options: {
+    block-types: [LAVA, WATER]
+  }
+}
+```
+
+## `only-block`
+
+Invalidates a location if it's [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) type is not a specific type. 
+
+#### Options
+
+- **`block-types`**: A list of [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)s
+
+#### Example
+
+```properties
+// Rulesets configuration
+{
+  type: only-block
+  options: {
+    block-types: [STONE]
+  }
+}
+```
+
+## `avoid-biome`
+
+Invalidates a location if it's [Biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html) type is a specific type. 
+
+#### Options
+
+- **`biome-types`**: A list of [Biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html)s
+
+#### Example
+
+```properties
+// Rulesets configuration
+{
+  type: avoid-biome
+  options: {
+    biome-types: [PLAINS]
+  }
+}
+```
+
+## `only-biome`
+
+Invalidates a location if it's [Biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html) type is not a specific type. 
+
+#### Options
+
+- **`biome-types`**: A list of [Biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html)s
+
+#### Example
+
+```properties
+// Rulesets configuration
+{
+  type: only-biome
+  options: {
+    biome-types: [PLAINS]
+  }
+}
+```
+
+## `avoid-entity`
+
+Invalidates a location if a specific entity type is within `radius` blocks of the location. 
+
+#### Options
+
+- **`entity-types`**: A list of [Entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html)s
+- **`radius``: How far should one of these mobs be to consider this location invalid
+
+#### Example
+
+```properties
+// Rulesets configuration
+{
+  type: avoid-entity
+  options: {
+    entity-types: [CREEPER, SKELETON, ZOMBIE],
+    radius: 10
+  }
+}
+```
+
+## `nearby-entity`
+
+Invalidates a location if a specific entity type isn't within `radius` blocks of the location. 
+
+#### Options
+
+- **`entity-types`**: A list of [Entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html)s
+- **`radius``: How far should one of these mobs be to consider this location valid
+
+#### Example
+
+```properties
+// Rulesets configuration
+{
+  type: nearby-entity
+  options: {
+    entity-types: [PIG, SHEEP, ZOMBIE],
+    radius: 10
+  }
+}
+```
