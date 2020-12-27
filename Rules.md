@@ -7,7 +7,7 @@ This page contains a list of rules included with QuantumAPI.
 - [`avoid-biome`](https://github.com/kadenscott/Quantum/wiki/Rules#avoid-biome)
 - [`only-biome`](https://github.com/kadenscott/Quantum/wiki/Rules#only-biome)
 - [`avoid-entity`](https://github.com/kadenscott/Quantum/wiki/Rules#avoid-entity)
-- [`nearby-entity`(]https://github.com/kadenscott/Quantum/wiki/Rules#nearby-entity)
+- [`nearby-entity`](https://github.com/kadenscott/Quantum/wiki/Rules#nearby-entity)
 
 ## `avoid-block`
 
