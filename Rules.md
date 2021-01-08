@@ -96,7 +96,7 @@ Invalidates a location if a specific entity type is within `radius` blocks of th
 #### Options
 
 - **`entity-types`**: A list of [Entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html)s
-- **`radius``: How far should one of these mobs be to consider this location invalid
+- **`radius`**: How far should one of these mobs be to consider this location invalid
 
 #### Example
 
@@ -118,7 +118,7 @@ Invalidates a location if a specific entity type isn't within `radius` blocks of
 #### Options
 
 - **`entity-types`**: A list of [Entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html)s
-- **`radius``: How far should one of these mobs be to consider this location valid
+- **`radius`**: How far should one of these mobs be to consider this location valid
 
 #### Example
 
