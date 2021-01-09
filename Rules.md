@@ -8,6 +8,7 @@ This page contains a list of rules included with QuantumAPI.
 - [`only-biome`](https://github.com/kadenscott/Quantum/wiki/Rules#only-biome)
 - [`avoid-entity`](https://github.com/kadenscott/Quantum/wiki/Rules#avoid-entity)
 - [`nearby-entity`](https://github.com/kadenscott/Quantum/wiki/Rules#nearby-entity)
+- [`avoid-region`](https://github.com/kadenscott/Quantum/wiki/Rules#avoid-region)
 
 ## `avoid-block`
 
@@ -129,6 +130,29 @@ Invalidates a location if a specific entity type isn't within `radius` blocks of
   options: {
     entity-types: [PIG, SHEEP, ZOMBIE],
     radius: 10
+  }
+}
+```
+
+## `avoid-region`
+
+Invalidates a location if it is within a WorldGuard region.
+
+Requires WorldGuard to be installed. 
+
+#### Options
+
+- **`regions`**: A list of region names to avoid. If you want to avoid all regions, set the list to `["*"]`.
+
+#### Example
+
+```properties
+// Rulesets configuration
+{
+  type: avoid-region
+  options: {
+    regions: ["spawn", "warzone"],
+//    regions: ["*"], // ignores all regions
   }
 }
 ```
