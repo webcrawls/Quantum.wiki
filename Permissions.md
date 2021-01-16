@@ -19,7 +19,8 @@ permissions:
     default: op
   quantum.api.command.validate:
     description: Gives access to /quantum validate.
-    default: op```
+    default: op
+```
 
 # QuantumWild
 
