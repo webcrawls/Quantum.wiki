@@ -27,3 +27,7 @@ These folders will contain configuration files. The first step is setting up Qua
 `plugins/QuantumAPI/config.conf` is where all the ruleset magic happens. The file should already contain example rulesets - one for the overworld, and one for the nether. Tweak these as you like - the configuration is filled with comments. [Click here to see a list of the different rules you can use.](https://github.com/kadenscott/Quantum/wiki/Rules)
 
 Note: it doesn't matter what you name a ruleset. Just make sure that the name is consistent across all Quantum configuration files - i.e. if you rename 'basic_nether' in QuantumAPI's configuration, you need to rename it in QuantumWild's configuration, too.
+
+## Further Reading
+
+Check out Quantum's command list [here](https://github.com/kadenscott/Quantum/wiki/Commands), and the permission list [here](https://github.com/kadenscott/Quantum/wiki/Permissions).
