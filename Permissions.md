@@ -39,7 +39,8 @@ permissions:
     description: bypasses /wild cooldown
   quantum.wild.warmup.bypass:
     default: op
-    description: bypasses /wild warmup```
+    description: bypasses /wild warmup
+```
 
 # QuantumSpawn
 
