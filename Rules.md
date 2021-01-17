@@ -9,6 +9,7 @@ This page contains a list of rules included with QuantumAPI.
 - [`avoid-entity`](https://github.com/kadenscott/Quantum/wiki/Rules#avoid-entity)
 - [`nearby-entity`](https://github.com/kadenscott/Quantum/wiki/Rules#nearby-entity)
 - [`avoid-region`](https://github.com/kadenscott/Quantum/wiki/Rules#avoid-region)
+- [`avoid-claims`](https://github.com/kadenscott/Quantum/wiki/Rules#avoid-claims)
 
 ## `avoid-block`
 
@@ -153,6 +154,28 @@ Requires WorldGuard to be installed.
   options: {
     regions: ["spawn", "warzone"],
 //    regions: ["*"], // ignores all regions
+  }
+}
+```
+
+## `avoid-claims`
+
+Invalidates a location if it is within a FactionsUUID.
+
+Requires FactionsUUID (or a fork) to be installed. 
+
+#### Options
+
+- **`factions-whitelist`**: A list of Faction names to allow. **Make sure you include "wilderness"!** 
+
+#### Example
+
+```properties
+// Rulesets configuration
+{
+  type: avoid-claims
+  options: {
+    factions-whitelist: ["wilderness", "warzone"]
   }
 }
 ```
